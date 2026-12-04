@@ -2,7 +2,7 @@
 
 ## Overview
 
-Simple browser calculator built with HTML and JavaScript. Supports the four basic operations, floating-point input, and error handling (division by zero / invalid input).
+Supports addition, subtraction, multiplication, division, floating-point input, and error handling (division by zero / invalid input), with a GitHub Pages demo.
 
 Une calculatrice simple en ligne de commande écrite en JavaScript .
 
