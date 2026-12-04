@@ -1,5 +1,9 @@
 # Calculatrice
 
+## Overview
+
+Simple browser calculator built with HTML and JavaScript. Supports the four basic operations, floating-point input, and error handling (division by zero / invalid input).
+
 Une calculatrice simple en ligne de commande écrite en JavaScript .
 
 ## Fonctionnalités
